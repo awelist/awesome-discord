@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of resources for the Discord API, Gateway WebSockets, bot frameworks, Embedded App Activities SDK, Slash Commands, interaction UI components, and community moderation tooling.
 
 Discord is a real-time voice, video, and text communication platform structured around community servers, channels, and interactive application integrations. Programmatic development on Discord involves Gateway WebSocket connections, REST APIs, Slash Commands, UI components (buttons, select menus, modals), embedded client Activities, and OAuth2 authentication. This list is intended for bot developers, Discord application architects, community managers, systems integration engineers, and server automation leads.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -75,10 +75,10 @@ Local proxies, payload inspectors, mock gateways, and permissions calculators fo
 
 ## Related Awesome Lists
 
-- [Awesome Twitch](https://github.com/brandonhimpfen/awesome-twitch) — Twitch Helix API, EventSub WebSockets, chat bots, and stream overlays.
-- [Awesome Reddit](https://github.com/brandonhimpfen/awesome-reddit) — Reddit Data API, Devvit platform, PRAW, and community moderation bots.
-- [Awesome JavaScript](https://github.com/brandonhimpfen/awesome-javascript) — Web runtimes, Node automation libraries, and asynchronous event pipelines.
-- [Awesome Python](https://github.com/brandonhimpfen/awesome-python) — Data scraping frameworks, media processing, and machine learning toolkits.
+- [Awesome Twitch](https://github.com/awelist/awesome-twitch) — Twitch Helix API, EventSub WebSockets, chat bots, and stream overlays.
+- [Awesome Reddit](https://github.com/awelist/awesome-reddit) — Reddit Data API, Devvit platform, PRAW, and community moderation bots.
+- [Awesome JavaScript](https://github.com/awelist/awesome-javascript) — Web runtimes, Node automation libraries, and asynchronous event pipelines.
+- [Awesome Python](https://github.com/awelist/awesome-python) — Data scraping frameworks, media processing, and machine learning toolkits.
 
 ## Contribute
 
